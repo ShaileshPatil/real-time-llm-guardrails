@@ -1,0 +1,6 @@
+pydantic>=2.10
+langgraph>=1.0
+mcp>=2.0
+anthropic>=0.34
+streamlit>=1.30
+pytest>=7.4
